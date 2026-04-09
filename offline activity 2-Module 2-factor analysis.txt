@@ -7,17 +7,17 @@
       "source": [
         "# Mini Tutorial: Factor Analysis\n",
         "\n",
-        "This notebook gives a beginner-friendly introduction to **factor analysis**.\n",
+        "This notebook gives a introduction to factor analysis.\n",
         "\n",
-        "It is written for people who have **never heard of factor analysis before**. The notebook explains the idea in simple words and then shows how to do it in Python with a small example.\n",
+        "The notebook explains the idea and then shows how to do it in Python with a small example.\n",
         "\n",
         "---\n",
         "\n",
         "## What is factor analysis?\n",
         "\n",
-        "Factor analysis is a statistical method that helps us find **hidden variables** (called **factors**) behind a group of observed variables.\n",
+        "Factor analysis is a statistical method that helps us find hidden variables, which are called factors, behind a group of observed variables.\n",
         "\n",
-        "For example, imagine a questionnaire with these items:\n",
+        "For example, if one imagines a questionnaire with these items:\n",
         "\n",
         "- I enjoy solving equations.\n",
         "- I feel confident in algebra.\n",
@@ -26,14 +26,13 @@
         "\n",
         "Some of these questions may be related because they measure a similar hidden ability or preference.\n",
         "\n",
-        "- The first two may reflect a hidden factor like **math confidence**.\n",
-        "- The last two may reflect a hidden factor like **language confidence**.\n",
+        "- The first two may reflect a hidden factor like math confidence.\n",
+        "- The last two may reflect a hidden factor like language confidence.\n",
         "\n",
         "Factor analysis tries to discover these hidden factors from the correlations in the data.\n",
         "\n",
         "---\n",
         "\n",
-        "## Why use factor analysis?\n",
         "\n",
         "Factor analysis is useful when:\n",
         "\n",
@@ -57,17 +56,17 @@
         "\n",
         "The observed variables will be:\n",
         "\n",
-        "- `algebra`\n",
-        "- `geometry`\n",
-        "- `statistics`\n",
-        "- `reading`\n",
-        "- `writing`\n",
-        "- `vocabulary`\n",
+        "- algebra\n",
+        "- geometry\n",
+        "- statistics\n",
+        "- reading\n",
+        "- writing\n",
+        "- vocabulary\n",
         "\n",
         "Behind the scenes, the data will contain two hidden factors:\n",
         "\n",
-        "1. **Math confidence**\n",
-        "2. **Language confidence**\n",
+        "1. Math confidence\n",
+        "2. Language confidence\n",
         "\n",
         "Then we will see whether factor analysis can recover these two factors.\n"
       ]
@@ -100,8 +99,8 @@
         "\n",
         "We assume that each student has two hidden traits:\n",
         "\n",
-        "- one for **math confidence**,\n",
-        "- one for **language confidence**.\n",
+        "- one for math confidence,\n",
+        "- one for language confidence.\n",
         "\n",
         "The questionnaire items will depend mostly on one of these hidden traits, plus a little random noise."
       ]
@@ -197,11 +196,11 @@
         "\n",
         "We should see that:\n",
         "\n",
-        "- `algebra`, `geometry`, and `statistics` are strongly correlated with each other,\n",
-        "- `reading`, `writing`, and `vocabulary` are strongly correlated with each other,\n",
+        "- algebra, geometry, and statistics are strongly correlated with each other,\n",
+        "- reading, writing, and vocabulary are strongly correlated with each other,\n",
         "- and the two groups are less strongly related across groups.\n",
         "\n",
-        "That suggests there may be **two hidden factors** in the data."
+        "That suggests there may be two hidden factors in the data."
       ]
     },
     {
@@ -232,7 +231,7 @@
       "source": [
         "## Step 4: Fit a factor analysis model\n",
         "\n",
-        "We will ask for **2 factors**, because in this example we expect two hidden dimensions.\n",
+        "We will ask for 2 factors, because in this example we expect two hidden dimensions.\n",
         "\n",
         "In real research, choosing the number of factors is an important step and may require additional methods such as scree plots, eigenvalues, or theory."
       ]
@@ -257,7 +256,7 @@
       "source": [
         "## Step 5: Inspect the factor loadings\n",
         "\n",
-        "The **factor loadings** show how strongly each observed variable is related to each factor.\n",
+        "The factor loadings show how strongly each observed variable is related to each factor.\n",
         "\n",
         "Large positive or negative values mean that the variable is strongly associated with that factor.\n",
         "\n",
@@ -310,10 +309,9 @@
         "\n",
         "Then we could interpret the factors as:\n",
         "\n",
-        "- **Factor 1 = Math confidence**\n",
-        "- **Factor 2 = Language confidence**\n",
+        "- Factor 1 = Math confidence\n",
+        "- Factor 2 = Language confidence\n",
         "\n",
-        "Important: the names of the factors are **not given automatically** by the computer. We have to interpret them based on the variables that load onto them."
       ]
     },
     {
@@ -364,7 +362,7 @@
         "\n",
         "In this notebook, we learned that:\n",
         "\n",
-        "1. **Factor analysis** is used to find hidden factors behind observed variables.\n",
+        "1. Factor analysis is used to find hidden factors behind observed variables.\n",
         "2. It is especially useful when several variables are correlated.\n",
         "3. The main result is the **factor loading matrix**, which shows how variables relate to the factors.\n",
         "4. The factors must be **interpreted by the researcher**.\n",
@@ -385,7 +383,7 @@
         "- rotating the factors for easier interpretation,\n",
         "- and validating the results theoretically.\n",
         "\n",
-        "Still, this notebook shows the basic idea clearly: **many observed variables can often be explained by a smaller number of hidden factors**."
+        "Still, this notebook shows the basic idea clearly: many observed variables can often be explained by a smaller number of hidden factors."
       ]
     }
   ],
